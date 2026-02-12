@@ -1,0 +1,31 @@
+[project]
+name = "pdf-questions-generator"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "Guillermo Marco", email = "guillermomarcoalija@gmail.com" }
+]
+dependencies = [
+  "flet==0.28.3"
+]
+
+[tool.flet]
+# project display name that is used as an app title on Android and iOS home screens,
+# shown in window titles and about app dialogs on desktop.
+product = "pdf-questions-generator"
+
+[tool.flet.app]
+path = "src"
+
+[tool.uv]
+dev-dependencies = [
+    "flet[all]==0.28.3",
+]
+
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.group.dev.dependencies]
+flet = {extras = ["all"], version = "0.28.3"}

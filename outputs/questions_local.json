@@ -1,0 +1,57 @@
+[
+  {
+    "pregunta": "¿Cuál es el objeto y finalidad de la Ley 17/2015, de 9 de julio, del Sistema Nacional de Protección Civil?",
+    "opciones": [
+      "A) Establecer un sistema nacional de protección civil",
+      "B) Regulación de la gestión de residuos",
+      "C) Fomento de la educación ambiental",
+      "D) Crear un fondo para víctimas de desastres naturales"
+    ],
+    "respuesta": "A",
+    "referencia": "Artículo 1"
+  },
+  {
+    "pregunta": "¿Quién o quiénes tienen derecho a la protección en caso de catástrofe según la Ley 17/2015?",
+    "opciones": [
+      "A) Solo los ciudadanos españoles",
+      "B) Todas las personas que se encuentren en el ámbito territorial español",
+      "C) Solo las víctimas directas de un desastre natural",
+      "D) Las empresas y organismos públicos"
+    ],
+    "respuesta": "B",
+    "referencia": "Artículo 5"
+  },
+  {
+    "pregunta": "¿Qué derecho tiene la persona en el ámbito de la protección civil según la Ley 17/2015?",
+    "opciones": [
+      "A) Solo el derecho a recibir información",
+      "B) El derecho a recibir información y participar en la toma de decisiones",
+      "C) Solo el derecho a participar en la toma de decisiones",
+      "D) No tiene derecho"
+    ],
+    "respuesta": "B",
+    "referencia": "Artículo 6-7"
+  },
+  {
+    "pregunta": "¿Qué se entiende por estrategia del Sistema Nacional de Protección Civil según la Ley 17/2015?",
+    "opciones": [
+      "A) Un plan de emergencia para cada región",
+      "B) La política general para la protección civil en el ámbito nacional",
+      "C) La lista de prioridades para la atención a víctimas de desastres naturales",
+      "D) El presupuesto anual para la protección civil"
+    ],
+    "respuesta": "B",
+    "referencia": "Artículo 4"
+  },
+  {
+    "pregunta": "¿Qué se entiende por deber de colaboración en el ámbito de la protección civil según la Ley 17/2015?",
+    "opciones": [
+      "A) La obligación de recibir ayuda en caso de necesidad",
+      "B) La responsabilidad de informar sobre situaciones de emergencia",
+      "C) El compromiso de trabajar en equipo con los servicios de emergencias",
+      "D) No hay deber de colaboración"
+    ],
+    "respuesta": "C",
+    "referencia": "Artículo 7 bis"
+  }
+]

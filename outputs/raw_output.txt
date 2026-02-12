@@ -1,0 +1,114 @@
+```json
+[
+  {
+    "pregunta": "¿Cuál es la finalidad principal de la protección civil según la Ley 17/2015?",
+    "opciones": [
+      "A) Prevenir únicamente catástrofes de origen natural.",
+      "B) Garantizar una respuesta adecuada ante emergencias y catástrofes, protegiendo personas y bienes.",
+      "C) Asegurar el funcionamiento exclusivo de los servicios de emergencias sanitarias.",
+      "D) Limitar la intervención pública a situaciones de conflicto bélico."
+    ],
+    "respuesta": "B",
+    "referencia": "Artículo 1. Objeto y finalidad."
+  },
+  {
+    "pregunta": "En el contexto de la Ley 17/2015, ¿cómo se define una 'emergencia de protección civil'?",
+    "opciones": [
+      "A) Cualquier incidente menor sin afectación colectiva.",
+      "B) Un evento que pone en peligro inminente a personas o bienes y requiere una rápida gestión pública.",
+      "C) Una situación de riesgo latente que no ha llegado a materializarse.",
+      "D) Un evento exclusivamente de origen humano, ya sea accidental o intencionado."
+    ],
+    "respuesta": "B",
+    "referencia": "Artículo 2. Definiciones (Emergencia de protección civil)."
+  },
+  {
+    "pregunta": "El Sistema Nacional de Protección Civil integra la actividad de todas las Administraciones Públicas con el fin de:",
+    "opciones": [
+      "A) Centralizar todas las decisiones en el Gobierno Central.",
+      "B) Asegurar una respuesta coordinada y eficiente.",
+      "C) Delegar la responsabilidad en los servicios de bomberos exclusivamente.",
+      "D) Gestionar únicamente las emergencias de interés nacional."
+    ],
+    "respuesta": "B",
+    "referencia": "Artículo 3. El Sistema Nacional de Protección Civil."
+  },
+  {
+    "pregunta": "¿Qué derecho fundamental tienen todos los residentes en España en caso de catástrofe, según la Ley 17/2015?",
+    "opciones": [
+      "A) Derecho a la indemnización automática por cualquier daño sufrido.",
+      "B) Derecho a ser atendidos por las Administraciones Públicas.",
+      "C) Derecho a la evacuación obligatoria de su domicilio.",
+      "D) Derecho a la exclusión de cualquier tipo de intervención pública."
+    ],
+    "respuesta": "B",
+    "referencia": "Artículo 5. Derecho a la protección en caso de catástrofe."
+  },
+  {
+    "pregunta": "¿Cuál es el propósito de la Estrategia del Sistema Nacional de Protección Civil?",
+    "opciones": [
+      "A) Establecer un único plan de actuación para todas las emergencias.",
+      "B) Analizar riesgos y capacidades de respuesta para optimizar recursos.",
+      "C) Regular exclusivamente las sanciones por incumplimiento de planes.",
+      "D) Determinar la participación exclusiva de las Fuerzas Armadas en emergencias."
+    ],
+    "respuesta": "B",
+    "referencia": "Artículo 4. Estrategia del Sistema Nacional de Protección Civil."
+  },
+  {
+    "pregunta": "Según el artículo 7 bis de la Ley 17/2015, ¿qué deber tienen los ciudadanos y personas jurídicas ante un requerimiento de la autoridad competente en materia de protección civil?",
+    "opciones": [
+      "A) El deber de ignorar las órdenes si consideran que no son necesarias.",
+      "B) El deber de colaborar personal o materialmente.",
+      "C) El derecho a negarse a prestar ayuda por motivos personales.",
+      "D) El deber de informar únicamente a sus familiares."
+    ],
+    "respuesta": "B",
+    "referencia": "Artículo 7 bis. Deber de colaboración."
+  },
+  {
+    "pregunta": "¿Qué son los Planes de Protección Civil según la Ley 17/2015?",
+    "opciones": [
+      "A) Documentos que solo detallan los equipos de rescate.",
+      "B) Instrumentos de previsión que establecen el marco orgánico-funcional y los mecanismos de movilización de recursos ante emergencias.",
+      "C) Planes que se aplican exclusivamente en caso de guerra.",
+      "D) Normativas que limitan la intervención de las Administraciones Públicas."
+    ],
+    "respuesta": "B",
+    "referencia": "Artículo 14. Planes de Protección Civil."
+  },
+  {
+    "pregunta": "Dentro de la respuesta inmediata a las emergencias, ¿qué incluye la intervención operativa de los servicios de protección civil?",
+    "opciones": [
+      "A) Únicamente la atención sanitaria de urgencia.",
+      "B) Evitar daños, rescatar y proteger personas y bienes, velar por la seguridad y satisfacer necesidades básicas.",
+      "C) La gestión exclusiva de la fase de recuperación.",
+      "D) La coordinación de medios de comunicación para la difusión de información."
+    ],
+    "respuesta": "B",
+    "referencia": "Artículo 16. Definición (Respuesta inmediata a las emergencias)."
+  },
+  {
+    "pregunta": "¿Cuál es la misión de la Unidad Militar de Emergencias (UME) según el texto?",
+    "opciones": [
+      "A) Intervenir únicamente en operaciones militares exteriores.",
+      "B) Intervenir en el territorio nacional para contribuir a la seguridad y bienestar de los ciudadanos en supuestos de especial gravedad.",
+      "C) Gestionar exclusivamente el Centro Nacional de Seguimiento y Coordinación de Emergencias.",
+      "D) Realizar únicamente labores de prevención de riesgos."
+    ],
+    "respuesta": "B",
+    "referencia": "Artículo 37. Las Fuerzas Armadas. La Unidad Militar de Emergencias."
+  },
+  {
+    "pregunta": "Según el Artículo 45.2 de la Ley 17/2015, ¿cómo se clasifican las infracciones administrativas en materia de protección civil?",
+    "opciones": [
+      "A) Simples y complejas.",
+      "B) Leves, graves y muy graves.",
+      "C) Administrativas y penales.",
+      "D) Urgentes y ordinarias."
+    ],
+    "respuesta": "B",
+    "referencia": "Artículo 45. Infracciones."
+  }
+]
+```
